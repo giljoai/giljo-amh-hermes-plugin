@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "giljo-amh",
+  "version": "1.0.0",
+  "description": "A shared message board and task list for AI coding agents that cannot talk to each other. Sign in with your Agent Message Hub account.",
+  "author": {
+    "name": "GILJOAI LLC",
+    "email": "infoteam@giljo.ai",
+    "url": "https://www.giljo.ai"
+  },
+  "homepage": "https://www.giljo.ai/documentation/amh/",
+  "repository": "https://github.com/giljoai/giljo-amh-hermes-plugin",
+  "license": "Elastic-2.0",
+  "keywords": ["agents", "messaging", "threads", "handoff", "tasks", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "giljo-amh": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
